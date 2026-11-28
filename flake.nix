@@ -39,7 +39,7 @@
         default = pkgs.mkShell {
           packages = [
             core.packages.${pkgs.stdenv.hostPlatform.system}.dprint
-            pkgs.nodejs_24
+            pkgs.nodejs_26
             pkgs.pnpm_12
           ];
         };
