@@ -2,7 +2,7 @@
 
 Build an npm package in memory from a map of file paths, pack it to a `.tgz`, or read a tarball back into a package. Nothing here touches the filesystem, and nothing runs `npm`.
 
-Requires Node.js 24 or later.
+Requires Node.js 22.12+, 24 or 26.
 
 ## Quick start
 

@@ -3,7 +3,7 @@
 ## Requirements
 
 - Nix with flakes
-- Node.js 24
+- Node.js 26
 - pnpm (the version pinned in `package.json`'s `packageManager`)
 - dprint, from the systemfsoftware/dprint flake
 
