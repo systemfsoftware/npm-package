@@ -41,6 +41,7 @@ updates:
         patterns:
           - "oxlint"
           - "oxlint-tsgolint"
+          - "@oxlint-tsgolint/*"
           - "@effect/tsgo"
           - "@oxlint/*"
         update-types: ["minor", "patch"]
@@ -48,6 +49,7 @@ updates:
         patterns:
           - "oxlint"
           - "oxlint-tsgolint"
+          - "@oxlint-tsgolint/*"
           - "@effect/tsgo"
           - "@oxlint/*"
         update-types: ["major"]
@@ -97,6 +99,7 @@ updates:
         exclude-patterns:
           - "oxlint"
           - "oxlint-tsgolint"
+          - "@oxlint-tsgolint/*"
           - "@effect/tsgo"
           - "@oxlint/*"
           - "@effect/*"
@@ -111,6 +114,7 @@ updates:
         exclude-patterns:
           - "oxlint"
           - "oxlint-tsgolint"
+          - "@oxlint-tsgolint/*"
           - "@effect/tsgo"
           - "@oxlint/*"
           - "@commitlint/*"
