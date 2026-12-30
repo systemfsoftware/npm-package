@@ -4,3 +4,7 @@
     - node-26-engines
     - packages-from-npm
     - pnpm-versioning
+"@systemfsoftware/npm-package@2.0.0":
+  dir: packages/npm-package
+  intents:
+    - require-node-26
