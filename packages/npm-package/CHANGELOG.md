@@ -1,5 +1,11 @@
 # @systemfsoftware/npm-package
 
+## 2.0.0
+
+### Major Changes
+
+- Require Node.js 26 or later. The package now declares `engines.node` as `>=26.0.0`, the line the workspace tests on.
+
 ## 1.1.0
 
 ### Minor Changes
